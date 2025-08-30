@@ -1,4 +1,4 @@
-# CVE Database Playground (cvedb-pg)
+# CVE Database Playground (PostgreSQL) (cvedb-pg)
 
 This repository contains an educational project developed as part of the Cybersecurity Weiterbildung.  
 The project explores handling and analysis of CVE (Common Vulnerabilities and Exposures) data.
