@@ -22,3 +22,10 @@ git clone https://github.com/vladvontranssilvanien/cvedb-pg.git
 cd cvedb-pg
 python3 main.py
 
+Contributions are accepted only via pull requests from forks.
+Each PR must include at least one signed commit by the PR author.
+Coauthors are recognized only for commits that land in main.
+
+* [ ] I authored at least one signed commit in this PR
+* [ ] I did not add manual “Co-authored-by” trailers
+* [ ] I read and follow the Contribution Policy in README
