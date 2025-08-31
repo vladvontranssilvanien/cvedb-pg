@@ -1,11 +1,13 @@
 # CVE Database Playground (cvedb-pg) (PostgreSQL)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)
-![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-blue)
-![Adminer v5](https://img.shields.io/badge/Adminer-v5-informational)
-[![Latest tag](https://img.shields.io/github/v/tag/vladvontranssilvanien/cvedb-pg)](https://github.com/vladvontranssilvanien/cvedb-pg/tags)
-![Docker Compose](https://img.shields.io/badge/Docker-Compose-informational)
-![SQLAlchemy](https://img.shields.io/badge/ORM-SQLAlchemy-red)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v0.1.1-blue)](https://github.com/vladvontranssilvanien/cvedb-pg/releases/tag/v0.1.1)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+![PostgreSQL](https://img.shields.io/badge/DB-PostgreSQL-336791)
+![OS](https://img.shields.io/badge/OS-macOS%20%7C%20Linux-lightgrey)
+![Made with Click](https://img.shields.io/badge/CLI-Click-yellow)
+![Docker](https://img.shields.io/badge/Runtime-Docker%20Compose-2496ED)
+![Adminer](https://img.shields.io/badge/DB%20UI-Adminer%205.x-1f6feb)
+
 
 
 This repository contains an educational project developed as part of the Cybersecurity Weiterbildung.  
