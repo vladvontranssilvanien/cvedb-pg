@@ -1,8 +1,6 @@
 # CVEDB — A Minimal CVE Database (PostgreSQL + Python CLI)
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/tag/vladvontranssilvanien/cvedb-pg?label=release)](https://github.com/vladvontranssilvanien/cvedb-pg/tags)
-![OS](https://img.shields.io/badge/OS-macOS%20%7C%20Linux-lightgrey)
-![Made with Click](https://img.shields.io/badge/CLI-Click-yellow)
+
 ## 1) Overview
 **Goal:** Build a useful, usable CVE-like database that stores vulnerabilities and supports basic analyst workflows (search, status tracking, exports).
 
