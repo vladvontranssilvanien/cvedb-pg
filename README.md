@@ -1,8 +1,11 @@
 # CVE Database Playground (cvedb-pg) (PostgreSQL)
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/tag/vladvontranssilvanien/cvedb-pg?label=release)](https://github.com/vladvontranssilvanien/cvedb-pg/tags)
-![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)
-![PostgreSQL](https://img.shields.io/badge/DB-PostgreSQL_16-%23336791.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)
+![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-blue)
+![Adminer v5](https://img.shields.io/badge/Adminer-v5-informational)
+[![Latest tag](https://img.shields.io/github/v/tag/vladvontranssilvanien/cvedb-pg)](https://github.com/vladvontranssilvanien/cvedb-pg/tags)
+![Docker Compose](https://img.shields.io/badge/Docker-Compose-informational)
+![SQLAlchemy](https://img.shields.io/badge/ORM-SQLAlchemy-red)
 
 
 This repository contains an educational project developed as part of the Cybersecurity Weiterbildung.  
