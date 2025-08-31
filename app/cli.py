@@ -1,3 +1,4 @@
+import csv
 import click
 from datetime import date
 from sqlalchemy import text, bindparam, String
@@ -6,7 +7,6 @@ import requests
 from datetime import datetime
 from app.db import engine, SessionLocal
 from app.models import Base, CVE, CWE, Vendor, Product, Affected, Reference
-import csv
 
 
 @click.group()
